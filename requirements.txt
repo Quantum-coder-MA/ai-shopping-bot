@@ -1,0 +1,25 @@
+# Telegram Bot
+python-telegram-bot==21.5
+
+# Web scraping
+playwright==1.44.0
+beautifulsoup4==4.12.3
+requests==2.32.3
+lxml==5.2.2
+
+# Database
+pymongo==4.7.2
+motor==3.4.0          # async MongoDB driver
+
+# AI / NLP
+groq==0.9.0
+
+# Scheduler
+APScheduler==3.10.4
+
+# Config
+python-dotenv==1.0.1
+
+# Utilities
+aiohttp==3.9.5
+tenacity==8.3.0        # retry logic for scrapers
